@@ -1,0 +1,80 @@
+{
+  "name": "ছাগলধরা গ্রাম — কমিউনিটি তথ্যকেন্দ্র",
+  "short_name": "ছাগলধরা গ্রাম",
+  "description": "ছাগলধরা গ্রামের কমিউনিটি তথ্যকেন্দ্র — ঘোষণা, রক্তদাতা, জরুরি নম্বর, তহবিল ও নাগরিক সেবার লিংক।",
+  "lang": "bn",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F6F9",
+  "theme_color": "#8E0E4A",
+  "categories": [
+    "social",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "গ্রামের কমিউনিটি",
+      "url": "./#village",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "নাগরিক সেবা",
+      "url": "./#services",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "নোটিশ",
+      "url": "./#notices",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "display_override": [
+    "standalone"
+  ],
+  "prefer_related_applications": false
+}
